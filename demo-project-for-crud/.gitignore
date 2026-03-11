@@ -31,3 +31,25 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Maven build folder
+target/
+
+# Logs
+*.log
+
+# Compiled files
+*.class
+
+# Eclipse / STS files
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
